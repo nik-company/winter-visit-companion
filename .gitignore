@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.pyc
+*.log
+winter-visit-backup*.json
+*.ics
+*.zip
+.zcode/
+/public/demo-data.mjs

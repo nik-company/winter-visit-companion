@@ -1,0 +1,12 @@
+{
+  "name": "winter-visit-companion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local-first winter visit planner and diary.",
+  "engines": { "node": ">=22.9.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

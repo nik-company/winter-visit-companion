@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#022d48">
+  <meta name="description" content="Plan your next clinic visit, keep notes, and find your way to the door.">
+  <title>Winter Visit Companion</title>
+  <link rel="icon" href="/snowmark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/vendor/maplibre-gl.js"></script>
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="#home"><img src="/snowmark.svg" alt="" width="38" height="38"><span>Winter<span class="brand-accent">Visit</span><small>COMPANION</small></span></a>
+      <nav id="main-nav" class="main-nav" aria-label="Main menu" hidden></nav>
+      <span id="header-status" class="header-status"><span class="status-dot"></span> Private by design</span>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1" class="site-main" aria-label="Winter Visit Companion"></main>
+  <footer class="site-footer"><div><span><span class="footer-snow" aria-hidden="true">✦</span> Winter Visit Companion</span><p>A planning tool, not medical advice.</p><p>Created by Sutyagin Nikita</p></div></footer>
+  <input id="backup-input" type="file" accept=".json,application/json" hidden>
+  <div id="announcer" class="sr-only" role="status" aria-live="polite"></div>
+  <dialog id="app-dialog" aria-labelledby="dialog-title"></dialog>
+  <noscript>This site needs JavaScript to save your notes and show your next visit.</noscript>
+</body>
+</html>
